@@ -32,5 +32,13 @@
         }
       }
     }
+    session: {
+      currentUser: {
+        id: 2
+        username: "KEvinBacon"
+        is_educator: true
+        img_url: "http://food.fnr.sndimg.com/content/dam/images/food/editorial/talent/guy-fieri/FN-TalentAvatar-Guy-Fieri-800x800.jpg.rend.hgtvcom.616.616.suffix/1457720995801.jpeg"
+      }
+    }
   }
 ```
