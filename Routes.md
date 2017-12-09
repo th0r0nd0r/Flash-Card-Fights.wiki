@@ -18,14 +18,14 @@
 
 ### `quizzes`
 
-## `by course`
+#### `by course`
 + `GET /api/courses/:courseId/quizzes` - quiz index for a course (maybe don't need this)
 + `GET /api/courses/:courseId/quizzes/:quizId` - quiz show under course
 + `POST /api/courses/:courseId/quizzes` - create a new quiz
 + `PATCH /api/courses/:courseId/quizzes/:quizId` - edit quiz
 + `DELETE /api/courses/:courseId/quizzes/:quizId` - delete quiz
 
-## `by subject`
+#### `by subject`
 + `GET /api/subjects/:subjectId/quizzes` - quiz index for a subject (maybe don't need this)
 + `GET /api/subjects/:subjectId/quizzes/:quizId` - quiz show under course
 + `POST /api/subjects/:subjectId/quizzes` - create a new quiz
