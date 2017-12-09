@@ -1,6 +1,6 @@
 ## Sample State
 ```
-    {
+  {
     entities: {
       courses: {
         1: {
