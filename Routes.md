@@ -56,7 +56,7 @@ normal routes, not nested
 + `/subjects/:subjectId` looking at a subject (shows all quizzes for that subject)
 
 + `/:quizId` - a quiz (probably don't need to nest this under course or subject on the frontend)
-Alternative (if we don't want to show the quiz index on `/course` and `/subject` by default):
+++ Alternative (if we don't want to show the quiz index on `/course` and `/subject` by default):
 + `/courses/:courseId/:quizId` and
 + `/subjects/:subjectId/:quizId`
 
