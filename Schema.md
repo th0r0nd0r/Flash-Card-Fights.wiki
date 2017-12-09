@@ -9,8 +9,6 @@
 `img_url`|string|not null
 `password_digest`|string|not null
 `session_token`|string|not null, indexed, unique
-`created_at`|datetime|not null
-`updated_at`|datetime|not null
 + `img_url` has a default image at the database level
 
 ## `course`
@@ -30,8 +28,6 @@
 `body`|string|not null
 `author_id`|integer|not null, indexed, foreign key
 `course_id`|integer|not null, indexed, foreign key
-`created_at`|datetime|not null
-`updated_at`|datetime|not null
 + `author_id` references `users`
 
 ## `subject`
