@@ -44,3 +44,20 @@ all the shit nested under quizzes
 
 ### `question attempt, quiz questions`
 normal routes, not nested
+
+## Frontend Routes
+
+`/login`
+`/signup`
+`/user/:userId` - user homepage
+`/courses` - courses a user owns/is a member of
+`/courses/:courseId` - course's page
+`/subjects` -subjects page
+`/subjects/:subjectId` looking at a subject (shows all quizzes for that subject)
+
+`/:quizId` - a quiz (probably don't need to nest this under course or subject on the frontend)
+Alternative (if we don't want to show the quiz index on `/course` and `/subject` by default):
+`/courses/:courseId/:quizId` and
+`/subjects/:subjectId/:quizId`
+
+`/:quizId/:Id` - showing a question
