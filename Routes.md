@@ -32,3 +32,15 @@
 + `PATCH /api/subjects/:subjectId/quizzes/:quizId` - edit quiz
 + `DELETE /api/subjects/:subjectId/quizzes/:quizId` - delete quiz
 
+### `subjects`
++ `GET /api/subjects` - index
++ `GET /api/subjects/:id` - subject show (and associated quizzes)
++ `POST /api/subjects` - create new subject
++ `PATCH /api/subjects/:id` - edit a subject
++ `DELETE /api/subjects/:id` -delete a subject (protect this one)
+
+### `questions`
+all the shit nested under quizzes
+
+### `question attempt, quiz questions`
+normal routes, not nested
